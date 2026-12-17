@@ -1,0 +1,36 @@
+lead_id,first_name,last_name,email,company,company_size,country,source,lead_score,lifecycle_stage,priority,routing_reason,owner,renewal_date,days_to_renewal
+L0073,Nina,Roy,nina.roy@summit-finance-49.example.com,Summit Finance 49,150.0,India,Partner,30,Customer - Lapsed,P2,Contract ended 246 days ago.,,2026-03-15,-246.0
+L0103,Maya,Nguyen,maya.nguyen@nova-foods-19.example.com,Nova Foods 19,3000.0,United States,Website,17,Customer - Lapsed,P2,Contract ended 165 days ago.,s.ali,2026-06-04,-165.0
+L0148,Maya,Singh,maya.singh@bright-studio-14.example.com,Bright Studio 14,40.0,United States,Website,17,Customer - Lapsed,P2,Contract ended 255 days ago.,s.ali,2026-03-06,-255.0
+L0203,Noah,Brown,noah.brown@bright-foods-38.example.com,Bright Foods 38,1200.0,United Kingdom,Webinar,17,Customer - Lapsed,P2,Contract ended 144 days ago.,a.rao,2026-06-25,-144.0
+L0144,Aarav,Silva,aarav.silva@apex-retail-53.example.com,Apex Retail 53,1200.0,United Kingdom,Outbound,10,Customer - Lapsed,P2,Contract ended 50 days ago.,k.dsouza,2026-09-27,-50.0
+L0187,Dev,Mehta,dev.mehta@orbit-foods-9.example.com,Orbit Foods 9,1200.0,India,Referral,9,Customer - Lapsed,P2,Contract ended 217 days ago.,m.chen,2026-04-13,-217.0
+L0200,Noah,Das,noah.das@apex-labs-1.example.com,Apex Labs 1,1200.0,India,Outbound,9,Customer - Lapsed,P2,Contract ended 183 days ago.,,2026-05-17,-183.0
+L0058,Omar,Iyer,omar.iyer@zen-retail-23.example.com,Zen Retail 23,3000.0,India,Webinar,8,Customer - Lapsed,P2,Contract ended 133 days ago.,s.ali,2026-07-06,-133.0
+L0218,Sofia,Kapoor,sofia.kapoor@zen-studio-33.example.com,Zen Studio 33,650.0,United Kingdom,Outbound,8,Customer - Lapsed,P2,Contract ended 178 days ago.,,2026-05-22,-178.0
+L0029,Priya,Costa,priya.costa@north-labs-6.example.com,North Labs 6,12.0,India,Paid Search,6,Customer - Lapsed,P2,Contract ended 224 days ago.,m.chen,2026-04-06,-224.0
+L0116,Kabir,Müller,kabir.muller@pioneer-mobility-77.example.com,Pioneer Mobility 77,650.0,United States,Website,6,Customer - Lapsed,P2,Contract ended 290 days ago.,m.chen,2026-01-30,-290.0
+L0130,Zara,Patel,zara.patel@bright-mobility-76.example.com,Bright Mobility 76,40.0,India,Webinar,4,Customer - Lapsed,P2,Contract ended 217 days ago.,k.dsouza,2026-04-13,-217.0
+L0165,Arjun,Fox,arjun.fox@bright-foods-71.example.com,Bright Foods 71,400.0,India,Webinar,4,Customer - Lapsed,P2,Contract ended 224 days ago.,k.dsouza,2026-04-06,-224.0
+L0039,Priya,Das,priya.das@summit-studio-31.example.com,Summit Studio 31,150.0,United Kingdom,Trade Show,1,Customer - Lapsed,P2,Contract ended 112 days ago.,s.ali,2026-07-27,-112.0
+L0100,Lucas,Smith,lucas.smith@pioneer-foods-24.example.com,Pioneer Foods 24,,United Kingdom,Referral,1,Customer - Lapsed,P2,Contract ended 41 days ago.,m.chen,2026-10-06,-41.0
+L0129,Arjun,Rossi,arjun.rossi@cedar-retail-67.example.com,Cedar Retail 67,400.0,Germany,Webinar,1,Customer - Lapsed,P2,Contract ended 49 days ago.,k.dsouza,2026-09-28,-49.0
+L0196,Maya,Kapoor,maya.kapoor@apex-logistics-15.example.com,Apex Logistics 15,400.0,Germany,Partner,1,Customer - Lapsed,P2,Contract ended 80 days ago.,,2026-08-28,-80.0
+L0065,Noah,Brown,noah.brown@apex-retail-49.example.com,Apex Retail 49,3000.0,United Kingdom,Paid Search,0,Customer - Lapsed,P2,Contract ended 96 days ago.,,2026-08-12,-96.0
+L0111,Hana,Brown,hana.brown@nova-studio-26.example.com,Nova Studio 26,250.0,United Kingdom,Referral,0,Customer - Lapsed,P2,Contract ended 55 days ago.,a.rao,2026-09-22,-55.0
+L0134,Hana,Patel,hana.patel@bright-works-57.example.com,Bright Works 57,12.0,Germany,Trade Show,8,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,k.dsouza,,
+L0034,Sofia,Iyer,sofia.iyer@zen-works-68.example.com,Zen Works 68,,United States,Outbound,5,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,m.chen,,
+L0110,Maya,Garcia,maya.garcia@blue-logistics-89.example.com,Blue Logistics 89,25.0,India,Webinar,5,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,,,
+L0151,Dev,Nguyen,dev.nguyen@pioneer-studio-54.example.com,Pioneer Studio 54,25.0,India,Webinar,5,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,,,
+L0183,Emma,Fox,emma.fox@nova-finance-35.example.com,Nova Finance 35,150.0,United States,Partner,5,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,,,
+L0199,Isha,Fox,isha.fox@bright-studio-37.example.com,Bright Studio 37,40.0,United States,Trade Show,5,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,s.ali,,
+L0201,Liam,Kapoor,liam.kapoor@cedar-retail-63.example.com,Cedar Retail 63,250.0,United Kingdom,Webinar,5,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,s.ali,,
+L0097,Liam,Müller,liam.muller@orbit-logistics-34.example.com,Orbit Logistics 34,80.0,India,Website,3,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,s.ali,,
+L0215,Dev,Garcia,dev.garcia@zen-finance-35.example.com,Zen Finance 35,25.0,United States,Trade Show,3,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,s.ali,,
+L0216,Nina,Brown,nina.brown@orbit-systems-82.example.com,Orbit Systems 82,1200.0,United Kingdom,Webinar,3,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,k.dsouza,,
+L0072,Hana,Fox,hana.fox@summit-works-14.example.com,Summit Works 14,40.0,United States,Paid Search,2,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,s.ali,,
+L0087,Sofia,Roy,sofia.roy@north-retail-95.example.com,North Retail 95,,United Kingdom,Webinar,2,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,a.rao,,
+L0099,Priya,Mehta,priya.mehta@north-logistics-51.example.com,North Logistics 51,3000.0,India,Referral,2,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,,,
+L0061,Emma,Singh,emma.singh@cedar-works-49.example.com,Cedar Works 49,400.0,India,Webinar,1,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,s.ali,,
+L0025,Zara,Walker,zara.walker@zen-labs-30.example.com,Zen Labs 30,650.0,United States,Partner,0,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,k.dsouza,,
+L0221,Noah,Rossi,noah.rossi@bright-mobility-42.example.com,Bright Mobility 42,150.0,United Arab Emirates,Webinar,0,Lost,P3,Previously lost lead or closed-lost opportunity; eligible for win-back.,a.rao,,

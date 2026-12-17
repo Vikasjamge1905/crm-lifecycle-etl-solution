@@ -1,0 +1,12 @@
+lead_id,first_name,last_name,email,company,company_size,country,source,lead_score,lifecycle_stage,priority,routing_reason,owner,renewal_date,days_to_renewal
+L0063,Olivia,Roy,olivia.roy@bright-foods-72.example.com,Bright Foods 72,650.0,India,Referral,64,Opportunity,P1,Open opportunity exists; routed by company size.,k.dsouza,,
+L0078,Isha,Das,isha.das@zen-works-71.example.com,Zen Works 71,1200.0,Germany,Outbound,55,SQL,P1,CRM-qualified or activity score reached the SQL threshold (60).,,,
+L0178,Dev,Iyer,dev.iyer@cedar-finance-12.example.com,Cedar Finance 12,3000.0,India,Referral,54,SQL,P1,CRM-qualified or activity score reached the SQL threshold (60).,a.rao,,
+L0153,Omar,Walker,omar.walker@bright-works-89.example.com,Bright Works 89,3000.0,United Kingdom,Website,52,SQL,P1,CRM-qualified or activity score reached the SQL threshold (60).,m.chen,,
+L0094,Zara,Sharma,zara.sharma@nova-logistics-61.example.com,Nova Logistics 61,1200.0,United States,Referral,50,SQL,P1,CRM-qualified or activity score reached the SQL threshold (60).,k.dsouza,,
+L0109,Maya,Iyer,maya.iyer@nova-works-94.example.com,Nova Works 94,1200.0,United States,Paid Search,48,SQL,P1,CRM-qualified or activity score reached the SQL threshold (60).,k.dsouza,,
+L0180,Dev,Singh,dev.singh@blue-logistics-73.example.com,Blue Logistics 73,650.0,Germany,Outbound,38,SQL,P1,CRM-qualified or activity score reached the SQL threshold (60).,s.ali,,
+L0195,Liam,Sharma,liam.sharma@orbit-systems-21.example.com,Orbit Systems 21,650.0,United Kingdom,Webinar,32,SQL,P1,CRM-qualified or activity score reached the SQL threshold (60).,,,
+L0223,Hana,Das,hana.das@summit-finance-75.example.com,Summit Finance 75,650.0,United Kingdom,Partner,46,Opportunity,P2,Open opportunity exists; routed by company size.,,,
+L0217,Aarav,Mehta,aarav.mehta@nova-works-63.example.com,Nova Works 63,1200.0,India,Referral,45,Opportunity,P2,Open opportunity exists; routed by company size.,m.chen,,
+L0226,Isha,Kapoor,isha.kapoor@nova-mobility-85.example.com,Nova Mobility 85,3000.0,United States,Outbound,40,Opportunity,P2,Open opportunity exists; routed by company size.,,,

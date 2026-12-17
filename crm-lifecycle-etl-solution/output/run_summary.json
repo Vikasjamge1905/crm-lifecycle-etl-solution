@@ -1,0 +1,20 @@
+{
+  "as_of_date": "2026-11-16",
+  "raw_counts": {
+    "leads": 259,
+    "activities": 963,
+    "opportunities": 99,
+    "orders": 68,
+    "tickets": 82
+  },
+  "clean_counts": {
+    "leads": 240,
+    "activities": 942,
+    "opportunities": 99,
+    "orders": 66,
+    "tickets": 81
+  },
+  "lifecycle_leads": 240,
+  "rejected_records": 43,
+  "duplicate_leads_merged": 10
+}

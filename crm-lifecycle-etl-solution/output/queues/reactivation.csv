@@ -1,0 +1,11 @@
+lead_id,first_name,last_name,email,company,company_size,country,source,lead_score,lifecycle_stage,priority,routing_reason,owner,renewal_date,days_to_renewal
+L0007,Nina,Fox,nina.fox@north-works-54.example.com,North Works 54,3000.0,India,Outbound,1,Dormant,P3,No qualifying engagement in 60 days (or no activity and lead older than 90 days).,a.rao,,
+L0054,Emma,Kapoor,emma.kapoor@zen-works-95.example.com,Zen Works 95,12.0,Germany,Paid Search,1,Dormant,P3,No qualifying engagement in 60 days (or no activity and lead older than 90 days).,k.dsouza,,
+L0077,Omar,Das,omar.das@zen-logistics-46.example.com,Zen Logistics 46,12.0,United Kingdom,Paid Search,1,Dormant,P3,No qualifying engagement in 60 days (or no activity and lead older than 90 days).,s.ali,,
+L0115,Sofia,Walker,sofia.walker@blue-health-52.example.com,Blue Health 52,400.0,United Arab Emirates,Partner,0,Dormant,P3,No qualifying engagement in 60 days (or no activity and lead older than 90 days).,,,
+L0128,Ethan,Kapoor,ethan.kapoor@apex-foods-61.example.com,Apex Foods 61,650.0,United States,Outbound,0,Dormant,P3,No qualifying engagement in 60 days (or no activity and lead older than 90 days).,m.chen,,
+L0164,Olivia,Khan,olivia.khan@cedar-foods-42.example.com,Cedar Foods 42,650.0,United States,Referral,0,Dormant,P3,No qualifying engagement in 60 days (or no activity and lead older than 90 days).,,,
+L0171,Maya,Kapoor,maya.kapoor@nova-mobility-93.example.com,Nova Mobility 93,250.0,United States,Website,0,Dormant,P3,No qualifying engagement in 60 days (or no activity and lead older than 90 days).,m.chen,,
+L0194,Zara,Roy,zara.roy@bright-mobility-1.example.com,Bright Mobility 1,400.0,United Kingdom,Outbound,0,Dormant,P3,No qualifying engagement in 60 days (or no activity and lead older than 90 days).,a.rao,,
+L0202,Emma,Costa,emma.costa@bright-mobility-77.example.com,Bright Mobility 77,25.0,United States,Website,0,Dormant,P3,No qualifying engagement in 60 days (or no activity and lead older than 90 days).,s.ali,,
+L0237,Emma,Sharma,emma.sharma@summit-works-44.example.com,Summit Works 44,150.0,United States,Partner,0,Dormant,P3,No qualifying engagement in 60 days (or no activity and lead older than 90 days).,k.dsouza,,

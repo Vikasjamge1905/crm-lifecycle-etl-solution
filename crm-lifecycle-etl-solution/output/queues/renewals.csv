@@ -1,0 +1,10 @@
+lead_id,first_name,last_name,email,company,company_size,country,source,lead_score,lifecycle_stage,priority,routing_reason,owner,renewal_date,days_to_renewal
+L0093,Kabir,Patel,kabir.patel@bright-mobility-56.example.com,Bright Mobility 56,400.0,India,Referral,19,Customer - Renewal Due,P1,Contract ends in 7 days.,s.ali,2026-11-23,7.0
+L0174,Omar,Rossi,omar.rossi@bright-systems-74.example.com,Bright Systems 74,80.0,India,Website,17,Customer - Renewal Due,P1,Contract ends in 11 days.,,2026-11-27,11.0
+L0138,Hana,Sharma,hana.sharma@pioneer-logistics-62.example.com,Pioneer Logistics 62,250.0,United States,Paid Search,12,Customer - Renewal Due,P1,Contract ends in 8 days.,,2026-11-24,8.0
+L0121,Omar,Singh,omar.singh@nova-retail-97.example.com,Nova Retail 97,3000.0,United States,Partner,6,Customer - Renewal Due,P1,Contract ends in 7 days.,,2026-11-23,7.0
+L0066,Zara,Smith,zara.smith@bright-logistics-28.example.com,Bright Logistics 28,1200.0,India,Trade Show,5,Customer - Renewal Due,P1,Contract ends in 6 days.,s.ali,2026-11-22,6.0
+L0031,Chloe,Kapoor,chloe.kapoor@zen-health-58.example.com,Zen Health 58,1200.0,India,Paid Search,24,Customer - Renewal Due,P2,Contract ends in 48 days.,s.ali,2027-01-03,48.0
+L0212,Lucas,Silva,lucas.silva@apex-studio-70.example.com,Apex Studio 70,12.0,United Kingdom,Paid Search,12,Customer - Renewal Due,P2,Contract ends in 40 days.,a.rao,2026-12-26,40.0
+L0021,Aarav,Silva,aarav.silva@orbit-foods-7.example.com,Orbit Foods 7,80.0,United States,Trade Show,5,Customer - Renewal Due,P2,Contract ends in 49 days.,m.chen,2027-01-04,49.0
+L0019,Lucas,Khan,lucas.khan@north-logistics-22.example.com,North Logistics 22,150.0,United States,Partner,4,Customer - Renewal Due,P2,Contract ends in 39 days.,m.chen,2026-12-25,39.0
